@@ -1,0 +1,6 @@
+{
+  "name": "ARAI++",
+  "description": "A classic full-featured AI companion crafted by Arnav Kumar, a 9th class student passionate about robotics, art, and app building.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
